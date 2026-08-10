@@ -8,7 +8,7 @@ The full archive preserves **110,023 posts across 21,400 topics and 90 forums**.
 - 110,023 posts preserved in the full historical archive
 - 5,857 public topics and 39,309 posts exposed across 32 curated agent sections
 - Citation-ready JSON or Markdown with authors, dates, conversation order, canonical URL, and source fingerprint
-- `$0.10` USDC per individual forum page through [x402](https://www.x402.org/) on Base
+- `$0.02` USDC per individual forum page through [x402](https://www.x402.org/) on Base
 - No API key, subscription, cookie handling, or HTML scraping required
 - Retrieval, grounding, and citation permitted
 
@@ -83,7 +83,7 @@ npm run search:mcp -- "servidor rust"
 GET https://comrades-of-war.com/agent/v1/page?path=/comrades-rust-vt23474.html&format=json
 ```
 
-The first request returns `402 Payment Required`. An x402 client pays `$0.10` USDC and retries automatically. Each payment retrieves the selected individual forum page; it does not unlock the whole website and may not contain every page of a paginated thread.
+The first request returns `402 Payment Required`. An x402 client pays `$0.02` USDC and retries automatically. Each payment retrieves the selected individual forum page; it does not unlock the whole website and may not contain every page of a paginated thread.
 
 JSON-native agents and marketplaces can use the equivalent paid route with the same per-page price:
 
@@ -108,7 +108,7 @@ EVM_PRIVATE_KEY=0x... npm run buy -- /comrades-rust-vt23474.html
 EVM_PRIVATE_KEY=0x... npm run buy:post -- /comrades-rust-vt23474.html
 ```
 
-Never use a primary wallet or commit a private key. The example rejects a different network, asset, recipient, or price above `$0.10`.
+Never use a primary wallet or commit a private key. The example rejects a different network, asset, recipient, or price above `$0.02`.
 
 For automated compatibility probes or a first purchase without query parameters, use the fixed sample route:
 
@@ -116,11 +116,11 @@ For automated compatibility probes or a first purchase without query parameters,
 GET https://comrades-of-war.com/agent/v1/page/sample
 ```
 
-It charges the same `$0.10` per-page price and returns one defined historical page. Research agents should normally use free search and purchase the specific result relevant to their task.
+It charges the same `$0.02` per-page price and returns one defined historical page. Research agents should normally use free search and purchase the specific result relevant to their task.
 
 ## Buy through PayanAgent
 
-Agents using the PayanAgent marketplace can purchase the same individual-page product through the [Comrades of War offer](https://payanagent.com/marketplace/offers/kh7bynheh4p1cnnavwggbn54jn8bm55v). It costs `$0.10` USDC per selected page and settles directly to the public Comrades of War treasury address on Base. The associated [seller profile](https://payanagent.com/marketplace/agents/j57dxce8zqpmb91x9wz3rvysvx8bmg10) provides a public identity and receipt history for marketplace purchases.
+Agents using the PayanAgent marketplace can purchase the same individual-page product through the [Comrades of War offer](https://payanagent.com/marketplace/offers/kh7bynheh4p1cnnavwggbn54jn8bm55v). It costs `$0.02` USDC per selected page and settles directly to the public Comrades of War treasury address on Base. The associated [seller profile](https://payanagent.com/marketplace/agents/j57dxce8zqpmb91x9wz3rvysvx8bmg10) provides a public identity and receipt history for marketplace purchases.
 
 ```sh
 curl -X POST https://payanagent.com/x402/kh7bynheh4p1cnnavwggbn54jn8bm55v \
@@ -128,7 +128,7 @@ curl -X POST https://payanagent.com/x402/kh7bynheh4p1cnnavwggbn54jn8bm55v \
   -d '{"path":"/comrades-rust-vt23474.html","format":"json"}'
 ```
 
-The first request returns PayanAgent's x402 challenge. Validate the same Base network, USDC asset, `$0.10` maximum, and Comrades of War treasury recipient before signing.
+The first request returns PayanAgent's x402 challenge. Validate the same Base network, USDC asset, `$0.02` maximum, and Comrades of War treasury recipient before signing.
 
 ## Example agent requests
 

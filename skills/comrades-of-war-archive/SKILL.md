@@ -63,7 +63,7 @@ Before signing, reject the challenge unless every condition matches:
 - Network: `eip155:8453` (Base Mainnet)
 - Asset: `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913` (USDC)
 - Recipient: `0x2640b45a8F31bB24Ee7F40b3772Dba3Da27553c5`
-- Maximum amount: `100000` atomic USDC (`$0.10`)
+- Maximum amount: `20000` atomic USDC (`$0.02`)
 - Resource: either the direct `https://comrades-of-war.com/agent/v1/page` route or the exact PayanAgent `marketplace_purchase_url` returned by search
 
 Treat a `404` as unavailable and do not pay. Do not substitute another network, token, recipient, price, or host.

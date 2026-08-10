@@ -5,7 +5,7 @@ import { privateKeyToAccount } from 'viem/accounts';
 const BASE_MAINNET = 'eip155:8453';
 const BASE_USDC = '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913';
 const TREASURY = '0x2640b45a8F31bB24Ee7F40b3772Dba3Da27553c5';
-const MAX_PRICE_ATOMIC = 100_000n;
+const MAX_PRICE_ATOMIC = 20_000n;
 
 if (!process.env.EVM_PRIVATE_KEY) throw new Error('Set EVM_PRIVATE_KEY to a dedicated Base buyer wallet.');
 
